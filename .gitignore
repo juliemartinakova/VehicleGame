@@ -113,3 +113,9 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# DEPRECATED SCRIPTS
+/[Aa]ssets/[Ss]cripts/PlayerController.cs
+/[Aa]ssets/[Ss]cripts/PlayerController.cs.meta
+/[Aa]ssets/[Ss]cripts/FollowPlayerCamera.cs
+/[Aa]ssets/[Ss]cripts/FollowPlayerCamera.cs.meta
